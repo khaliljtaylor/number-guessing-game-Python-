@@ -66,4 +66,4 @@ A simple Python console game where the player tries to guess a randomly generate
 
    ```bash
 
-   git clone https://github.com/your-username/number-guessing-game.git
+   git clone https://github.com/khaliljtaylor/number-guessing-game.git
